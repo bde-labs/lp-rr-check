@@ -1,0 +1,536 @@
+[
+  {
+    "name": "clean-type",
+    "exit": 0,
+    "stdout": "preference: 10\nname: loc-a.sample.test.\n",
+    "stderr": ""
+  },
+  {
+    "name": "clean-bare",
+    "exit": 0,
+    "stdout": "preference: 10\nname: loc-a.sample.test.\n",
+    "stderr": ""
+  },
+  {
+    "name": "clean-no-lf",
+    "exit": 0,
+    "stdout": "preference: 10\nname: loc-a.sample.test.\n",
+    "stderr": ""
+  },
+  {
+    "name": "lowercase-type",
+    "exit": 0,
+    "stdout": "preference: 10\nname: loc-a.sample.test.\n",
+    "stderr": ""
+  },
+  {
+    "name": "mixed-lp",
+    "exit": 0,
+    "stdout": "preference: 10\nname: loc-a.sample.test.\n",
+    "stderr": ""
+  },
+  {
+    "name": "mixed-lP",
+    "exit": 0,
+    "stdout": "preference: 10\nname: loc-a.sample.test.\n",
+    "stderr": ""
+  },
+  {
+    "name": "pref-zero",
+    "exit": 0,
+    "stdout": "preference: 0\nname: loc-a.sample.test.\n",
+    "stderr": ""
+  },
+  {
+    "name": "pref-max",
+    "exit": 0,
+    "stdout": "preference: 65535\nname: loc-a.sample.test.\n",
+    "stderr": ""
+  },
+  {
+    "name": "pref-zeros",
+    "exit": 0,
+    "stdout": "preference: 10\nname: loc-a.sample.test.\n",
+    "stderr": ""
+  },
+  {
+    "name": "pref-00000",
+    "exit": 0,
+    "stdout": "preference: 0\nname: loc-a.sample.test.\n",
+    "stderr": ""
+  },
+  {
+    "name": "spaces",
+    "exit": 0,
+    "stdout": "preference: 10\nname: loc-a.sample.test.\n",
+    "stderr": ""
+  },
+  {
+    "name": "escape-letters",
+    "exit": 0,
+    "stdout": "preference: 10\nname: loc-a.sample.test.\n",
+    "stderr": ""
+  },
+  {
+    "name": "escape-letter-t",
+    "exit": 0,
+    "stdout": "preference: 10\nname: t.sample.test.\n",
+    "stderr": ""
+  },
+  {
+    "name": "escape-letter-n",
+    "exit": 0,
+    "stdout": "preference: 10\nname: n.sample.test.\n",
+    "stderr": ""
+  },
+  {
+    "name": "quoted-space",
+    "exit": 0,
+    "stdout": "preference: 10\nname: loc\\032a.sample.test.\n",
+    "stderr": ""
+  },
+  {
+    "name": "quote-inside",
+    "exit": 0,
+    "stdout": "preference: 10\nname: a\\034b.sample.test.\n",
+    "stderr": ""
+  },
+  {
+    "name": "quote-space",
+    "exit": 0,
+    "stdout": "preference: 10\nname: a\\034\\032b.sample.test.\n",
+    "stderr": ""
+  },
+  {
+    "name": "escaped-quote",
+    "exit": 0,
+    "stdout": "preference: 10\nname: \\034ab.sample.test.\n",
+    "stderr": ""
+  },
+  {
+    "name": "quoted-concat",
+    "exit": 0,
+    "stdout": "preference: 10\nname: loca.sample.test.\n",
+    "stderr": ""
+  },
+  {
+    "name": "quoted-dot-data",
+    "exit": 0,
+    "stdout": "preference: 10\nname: ab\\046.\n",
+    "stderr": ""
+  },
+  {
+    "name": "escaped-dot-label",
+    "exit": 0,
+    "stdout": "preference: 10\nname: loc\\046a.sample.test.\n",
+    "stderr": ""
+  },
+  {
+    "name": "escaped-space",
+    "exit": 0,
+    "stdout": "preference: 10\nname: loc\\032a.sample.test.\n",
+    "stderr": ""
+  },
+  {
+    "name": "nul-octet",
+    "exit": 0,
+    "stdout": "preference: 10\nname: \\000.sample.test.\n",
+    "stderr": ""
+  },
+  {
+    "name": "octet-255",
+    "exit": 0,
+    "stdout": "preference: 10\nname: \\255.sample.test.\n",
+    "stderr": ""
+  },
+  {
+    "name": "at-label",
+    "exit": 0,
+    "stdout": "preference: 10\nname: \\064.\n",
+    "stderr": ""
+  },
+  {
+    "name": "hyphen-edges",
+    "exit": 0,
+    "stdout": "preference: 10\nname: -loc.b-.sample.test.\n",
+    "stderr": ""
+  },
+  {
+    "name": "underscore",
+    "exit": 0,
+    "stdout": "preference: 10\nname: _loc.sample.test.\n",
+    "stderr": ""
+  },
+  {
+    "name": "star-label",
+    "exit": 0,
+    "stdout": "preference: 10\nname: \\042.sample.test.\n",
+    "stderr": ""
+  },
+  {
+    "name": "keep-case",
+    "exit": 0,
+    "stdout": "preference: 10\nname: Loc-A.Sample.Test.\n",
+    "stderr": ""
+  },
+  {
+    "name": "backslash-label",
+    "exit": 0,
+    "stdout": "preference: 10\nname: \\092.\n",
+    "stderr": ""
+  },
+  {
+    "name": "punycode-literal",
+    "exit": 0,
+    "stdout": "preference: 10\nname: xn--ab.sample.test.\n",
+    "stderr": ""
+  },
+  {
+    "name": "label-63",
+    "exit": 0,
+    "stdout": "preference: 10\nname: aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.\n",
+    "stderr": ""
+  },
+  {
+    "name": "wire-127",
+    "exit": 0,
+    "stdout": "preference: 10\nname: a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.\n",
+    "stderr": ""
+  },
+  {
+    "name": "wire-255",
+    "exit": 0,
+    "stdout": "preference: 10\nname: aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb.\n",
+    "stderr": ""
+  },
+  {
+    "name": "bad-type-foo",
+    "exit": 1,
+    "stdout": "error bad-type\n",
+    "stderr": ""
+  },
+  {
+    "name": "bad-type-mx",
+    "exit": 1,
+    "stdout": "error bad-type\n",
+    "stderr": ""
+  },
+  {
+    "name": "bad-type-in",
+    "exit": 1,
+    "stdout": "error bad-type\n",
+    "stderr": ""
+  },
+  {
+    "name": "bad-type-lone",
+    "exit": 1,
+    "stdout": "error bad-type\n",
+    "stderr": ""
+  },
+  {
+    "name": "bad-type-a",
+    "exit": 1,
+    "stdout": "error bad-type\n",
+    "stderr": ""
+  },
+  {
+    "name": "bad-type-lp1",
+    "exit": 1,
+    "stdout": "error bad-type\n",
+    "stderr": ""
+  },
+  {
+    "name": "bad-type-digit-first",
+    "exit": 1,
+    "stdout": "error bad-type\n",
+    "stderr": ""
+  },
+  {
+    "name": "bad-type-wins",
+    "exit": 1,
+    "stdout": "error bad-type\n",
+    "stderr": ""
+  },
+  {
+    "name": "owner-word",
+    "exit": 1,
+    "stdout": "error bad-type\n",
+    "stderr": ""
+  },
+  {
+    "name": "lone-type",
+    "exit": 1,
+    "stdout": "error bad-shape\n",
+    "stderr": ""
+  },
+  {
+    "name": "missing-name",
+    "exit": 1,
+    "stdout": "error bad-shape\n",
+    "stderr": ""
+  },
+  {
+    "name": "bare-pref",
+    "exit": 1,
+    "stdout": "error bad-shape\n",
+    "stderr": ""
+  },
+  {
+    "name": "empty",
+    "exit": 1,
+    "stdout": "error bad-shape\n",
+    "stderr": ""
+  },
+  {
+    "name": "spaces-only",
+    "exit": 1,
+    "stdout": "error bad-shape\n",
+    "stderr": ""
+  },
+  {
+    "name": "name-only",
+    "exit": 1,
+    "stdout": "error bad-shape\n",
+    "stderr": ""
+  },
+  {
+    "name": "extra-token",
+    "exit": 1,
+    "stdout": "error bad-shape\n",
+    "stderr": ""
+  },
+  {
+    "name": "second-lp",
+    "exit": 1,
+    "stdout": "error bad-shape\n",
+    "stderr": ""
+  },
+  {
+    "name": "later-lp",
+    "exit": 1,
+    "stdout": "error bad-shape\n",
+    "stderr": ""
+  },
+  {
+    "name": "dotted-owner",
+    "exit": 1,
+    "stdout": "error bad-shape\n",
+    "stderr": ""
+  },
+  {
+    "name": "ttl-first",
+    "exit": 1,
+    "stdout": "error bad-shape\n",
+    "stderr": ""
+  },
+  {
+    "name": "paren",
+    "exit": 1,
+    "stdout": "error bad-shape\n",
+    "stderr": ""
+  },
+  {
+    "name": "paren-end",
+    "exit": 1,
+    "stdout": "error bad-shape\n",
+    "stderr": ""
+  },
+  {
+    "name": "paren-and-mx",
+    "exit": 1,
+    "stdout": "error bad-shape\n",
+    "stderr": ""
+  },
+  {
+    "name": "semicolon",
+    "exit": 1,
+    "stdout": "error bad-shape\n",
+    "stderr": ""
+  },
+  {
+    "name": "semicolon-escaped",
+    "exit": 1,
+    "stdout": "error bad-shape\n",
+    "stderr": ""
+  },
+  {
+    "name": "generic-hash",
+    "exit": 1,
+    "stdout": "error bad-shape\n",
+    "stderr": ""
+  },
+  {
+    "name": "plus-pref",
+    "exit": 1,
+    "stdout": "error bad-preference\n",
+    "stderr": ""
+  },
+  {
+    "name": "minus-pref",
+    "exit": 1,
+    "stdout": "error bad-preference\n",
+    "stderr": ""
+  },
+  {
+    "name": "pref-65536",
+    "exit": 1,
+    "stdout": "error bad-preference\n",
+    "stderr": ""
+  },
+  {
+    "name": "pref-99999",
+    "exit": 1,
+    "stdout": "error bad-preference\n",
+    "stderr": ""
+  },
+  {
+    "name": "pref-six",
+    "exit": 1,
+    "stdout": "error bad-preference\n",
+    "stderr": ""
+  },
+  {
+    "name": "pref-letter",
+    "exit": 1,
+    "stdout": "error bad-preference\n",
+    "stderr": ""
+  },
+  {
+    "name": "pref-wins",
+    "exit": 1,
+    "stdout": "error bad-preference\n",
+    "stderr": ""
+  },
+  {
+    "name": "extra-bad-pref",
+    "exit": 1,
+    "stdout": "error bad-shape\n",
+    "stderr": ""
+  },
+  {
+    "name": "fullwidth-digit",
+    "exit": 1,
+    "stdout": "error bad-preference\n",
+    "stderr": ""
+  },
+  {
+    "name": "marker-pref",
+    "exit": 1,
+    "stdout": "error bad-preference\n",
+    "stderr": ""
+  },
+  {
+    "name": "relative",
+    "exit": 1,
+    "stdout": "error bad-name\n",
+    "stderr": ""
+  },
+  {
+    "name": "root-name",
+    "exit": 1,
+    "stdout": "error bad-name\n",
+    "stderr": ""
+  },
+  {
+    "name": "origin-at",
+    "exit": 1,
+    "stdout": "error bad-name\n",
+    "stderr": ""
+  },
+  {
+    "name": "empty-label",
+    "exit": 1,
+    "stdout": "error bad-name\n",
+    "stderr": ""
+  },
+  {
+    "name": "label-64",
+    "exit": 1,
+    "stdout": "error bad-name\n",
+    "stderr": ""
+  },
+  {
+    "name": "wire-128",
+    "exit": 1,
+    "stdout": "error bad-name\n",
+    "stderr": ""
+  },
+  {
+    "name": "wire-256",
+    "exit": 1,
+    "stdout": "error bad-name\n",
+    "stderr": ""
+  },
+  {
+    "name": "quoted-dot-relative",
+    "exit": 1,
+    "stdout": "error bad-name\n",
+    "stderr": ""
+  },
+  {
+    "name": "dot-escape-relative",
+    "exit": 1,
+    "stdout": "error bad-name\n",
+    "stderr": ""
+  },
+  {
+    "name": "escape-256",
+    "exit": 1,
+    "stdout": "error bad-name\n",
+    "stderr": ""
+  },
+  {
+    "name": "short-escape",
+    "exit": 1,
+    "stdout": "error bad-name\n",
+    "stderr": ""
+  },
+  {
+    "name": "one-digit-escape",
+    "exit": 1,
+    "stdout": "error bad-name\n",
+    "stderr": ""
+  },
+  {
+    "name": "dangling-escape",
+    "exit": 1,
+    "stdout": "error bad-name\n",
+    "stderr": ""
+  },
+  {
+    "name": "unclosed-quote",
+    "exit": 1,
+    "stdout": "error bad-name\n",
+    "stderr": ""
+  },
+  {
+    "name": "empty-quoted-label",
+    "exit": 1,
+    "stdout": "error bad-name\n",
+    "stderr": ""
+  },
+  {
+    "name": "marker-name",
+    "exit": 1,
+    "stdout": "error bad-name\n",
+    "stderr": ""
+  },
+  {
+    "name": "micro-name",
+    "exit": 1,
+    "stdout": "error bad-name\n",
+    "stderr": ""
+  },
+  {
+    "name": "kelvin-alone",
+    "exit": 1,
+    "stdout": "error bad-shape\n",
+    "stderr": ""
+  },
+  {
+    "name": "two-lines",
+    "exit": 1,
+    "stdout": "error extra-line\n",
+    "stderr": ""
+  }
+]

@@ -1,0 +1,27 @@
+#!/bin/sh
+set -eu
+cd "$(dirname "$0")"
+python3 -B - <<'PY'
+import os
+import sys
+from lp_rr_check import survey
+
+for root, dirs, files in os.walk('.', followlinks=False):
+    entries = [(name, os.path.isdir(os.path.join(root, name)), os.path.islink(os.path.join(root, name))) for name in dirs + files]
+    try:
+        dirs[:] = survey(entries)
+    except ValueError:
+        sys.exit('symlink found')
+    if '__pycache__' in dirs or '__pycache__' in files:
+        sys.exit('__pycache__ found')
+    for name in files:
+        with open(os.path.join(root, name), 'rb') as source:
+            data = source.read()
+        if b'\x00' in data:
+            sys.exit('NUL found')
+        try:
+            data.decode('utf-8')
+        except UnicodeDecodeError:
+            sys.exit('invalid UTF-8 found')
+PY
+python3 -B -m unittest discover -s tests
