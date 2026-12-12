@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lp-rr-check"
+version = "0.1.0"
+requires-python = ">=3.9"
+license = "MIT"
+description = "Check one saved LP line for a 16-bit preference and one absolute domain name."
+keywords = ["dns", "lp", "ilnp", "locator", "domain-name", "rfc6742", "presentation"]
+
+[project.scripts]
+lp-rr-check = "lp_rr_check.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/lp-rr-check"
+Issues = "https://github.com/bde-labs/lp-rr-check/issues"
+
+[tool.setuptools]
+packages = ["lp_rr_check"]
